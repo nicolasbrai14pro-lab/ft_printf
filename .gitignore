@@ -1,0 +1,16 @@
+# Object files
+*.o
+*.a
+
+# Editor files
+*.swp
+*~
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Test files
+main.c
+a.out
